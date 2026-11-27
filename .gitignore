@@ -1,0 +1,30 @@
+# Git Ignore File (AI generated because I don't know how to use git)
+
+# 1. Your specific instruction file
+studentsGuide.pdf
+# (Or use *.pdf if you have multiple PDFs you want to ignore)
+
+# 2. C Compiled Object Files
+*.o
+*.obj
+*.gch
+*.pch
+
+# 3. Compiled Executables and Binaries
+*.exe
+*.out
+*.app
+a.out
+
+# 4. Libraries
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# 5. IDE and OS Junk (VS Code, Mac/Windows system files)
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
