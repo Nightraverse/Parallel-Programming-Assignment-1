@@ -1,4 +1,3 @@
-b-cn1702.hpc2n.umu.se
 Architecture:                            x86_64
 CPU op-mode(s):                          32-bit, 64-bit
 Address sizes:                           52 bits physical, 57 bits virtual
@@ -44,74 +43,146 @@ Vulnerability Tsa:                       Mitigation; Clear CPU buffers
 Vulnerability Tsx async abort:           Not affected
 Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
 n=1200 threads=1 run=1
- test(1200):	0.075529 secs
- perf(GEMM):	45.757 GFlop/s
+ test(1200):	0.075626 secs
+ perf(GEMM):	45.699 GFlop/s
 n=1200 threads=1 run=2
- test(1200):	0.075914 secs
- perf(GEMM):	45.525 GFlop/s
+ test(1200):	0.075302 secs
+ perf(GEMM):	45.895 GFlop/s
 n=1200 threads=1 run=3
- test(1200):	0.075345 secs
- perf(GEMM):	45.869 GFlop/s
+ test(1200):	0.075190 secs
+ perf(GEMM):	45.964 GFlop/s
 n=1200 threads=2 run=1
- test(1200):	0.038297 secs
- perf(GEMM):	90.241 GFlop/s
+ test(1200):	0.043348 secs
+ perf(GEMM):	79.728 GFlop/s
 n=1200 threads=2 run=2
- test(1200):	0.038364 secs
- perf(GEMM):	90.085 GFlop/s
+ test(1200):	0.041912 secs
+ perf(GEMM):	82.458 GFlop/s
 n=1200 threads=2 run=3
- test(1200):	0.038542 secs
- perf(GEMM):	89.667 GFlop/s
+ test(1200):	0.042103 secs
+ perf(GEMM):	82.084 GFlop/s
 n=1200 threads=4 run=1
- test(1200):	0.020225 secs
- perf(GEMM):	170.875 GFlop/s
+ test(1200):	0.022609 secs
+ perf(GEMM):	152.863 GFlop/s
 n=1200 threads=4 run=2
- test(1200):	0.020239 secs
- perf(GEMM):	170.756 GFlop/s
+ test(1200):	0.024009 secs
+ perf(GEMM):	143.947 GFlop/s
 n=1200 threads=4 run=3
- test(1200):	0.021910 secs
- perf(GEMM):	157.738 GFlop/s
+ test(1200):	0.021703 secs
+ perf(GEMM):	159.239 GFlop/s
 n=1200 threads=8 run=1
- test(1200):	0.012938 secs
- perf(GEMM):	267.118 GFlop/s
+ test(1200):	0.013315 secs
+ perf(GEMM):	259.558 GFlop/s
 n=1200 threads=8 run=2
- test(1200):	0.011654 secs
- perf(GEMM):	296.542 GFlop/s
+ test(1200):	0.013102 secs
+ perf(GEMM):	263.768 GFlop/s
 n=1200 threads=8 run=3
- test(1200):	0.010812 secs
- perf(GEMM):	319.654 GFlop/s
+ test(1200):	0.013497 secs
+ perf(GEMM):	256.062 GFlop/s
+n=1200 threads=16 run=1
+ test(1200):	0.008835 secs
+ perf(GEMM):	391.172 GFlop/s
+n=1200 threads=16 run=2
+ test(1200):	0.009386 secs
+ perf(GEMM):	368.224 GFlop/s
+n=1200 threads=16 run=3
+ test(1200):	0.008912 secs
+ perf(GEMM):	387.806 GFlop/s
+n=1200 threads=32 run=1
+ test(1200):	0.007336 secs
+ perf(GEMM):	471.087 GFlop/s
+n=1200 threads=32 run=2
+ test(1200):	0.006872 secs
+ perf(GEMM):	502.879 GFlop/s
+n=1200 threads=32 run=3
+ test(1200):	0.006711 secs
+ perf(GEMM):	515.010 GFlop/s
+n=1200 threads=64 run=1
+ test(1200):	0.007439 secs
+ perf(GEMM):	464.588 GFlop/s
+n=1200 threads=64 run=2
+ test(1200):	0.016801 secs
+ perf(GEMM):	205.707 GFlop/s
+n=1200 threads=64 run=3
+ test(1200):	0.018724 secs
+ perf(GEMM):	184.577 GFlop/s
+n=1200 threads=128 run=1
+ test(1200):	0.022749 secs
+ perf(GEMM):	151.916 GFlop/s
+n=1200 threads=128 run=2
+ test(1200):	0.020978 secs
+ perf(GEMM):	164.748 GFlop/s
+n=1200 threads=128 run=3
+ test(1200):	0.010064 secs
+ perf(GEMM):	343.394 GFlop/s
 n=12000 threads=1 run=1
- test(12000):	73.073351 secs
- perf(GEMM):	47.295 GFlop/s
+ test(12000):	72.701631 secs
+ perf(GEMM):	47.537 GFlop/s
 n=12000 threads=1 run=2
- test(12000):	72.786186 secs
- perf(GEMM):	47.482 GFlop/s
+ test(12000):	72.963302 secs
+ perf(GEMM):	47.366 GFlop/s
 n=12000 threads=1 run=3
- test(12000):	72.835168 secs
- perf(GEMM):	47.450 GFlop/s
+ test(12000):	72.918877 secs
+ perf(GEMM):	47.395 GFlop/s
 n=12000 threads=2 run=1
- test(12000):	38.838271 secs
- perf(GEMM):	88.984 GFlop/s
+ test(12000):	40.463463 secs
+ perf(GEMM):	85.410 GFlop/s
 n=12000 threads=2 run=2
- test(12000):	38.724961 secs
- perf(GEMM):	89.245 GFlop/s
+ test(12000):	38.750915 secs
+ perf(GEMM):	89.185 GFlop/s
 n=12000 threads=2 run=3
- test(12000):	39.046424 secs
- perf(GEMM):	88.510 GFlop/s
+ test(12000):	39.027746 secs
+ perf(GEMM):	88.552 GFlop/s
 n=12000 threads=4 run=1
- test(12000):	19.267957 secs
- perf(GEMM):	179.365 GFlop/s
+ test(12000):	18.258226 secs
+ perf(GEMM):	189.285 GFlop/s
 n=12000 threads=4 run=2
- test(12000):	19.205021 secs
- perf(GEMM):	179.953 GFlop/s
+ test(12000):	18.435111 secs
+ perf(GEMM):	187.468 GFlop/s
 n=12000 threads=4 run=3
- test(12000):	19.182882 secs
- perf(GEMM):	180.161 GFlop/s
+ test(12000):	18.756240 secs
+ perf(GEMM):	184.259 GFlop/s
 n=12000 threads=8 run=1
- test(12000):	9.577493 secs
- perf(GEMM):	360.846 GFlop/s
+ test(12000):	9.731618 secs
+ perf(GEMM):	355.131 GFlop/s
 n=12000 threads=8 run=2
- test(12000):	9.474561 secs
- perf(GEMM):	364.766 GFlop/s
+ test(12000):	9.698700 secs
+ perf(GEMM):	356.336 GFlop/s
 n=12000 threads=8 run=3
- test(12000):	9.480247 secs
- perf(GEMM):	364.547 GFlop/s
+ test(12000):	9.228657 secs
+ perf(GEMM):	374.486 GFlop/s
+n=12000 threads=16 run=1
+ test(12000):	4.761298 secs
+ perf(GEMM):	725.852 GFlop/s
+n=12000 threads=16 run=2
+ test(12000):	4.579663 secs
+ perf(GEMM):	754.641 GFlop/s
+n=12000 threads=16 run=3
+ test(12000):	4.539218 secs
+ perf(GEMM):	761.365 GFlop/s
+n=12000 threads=32 run=1
+ test(12000):	2.309811 secs
+ perf(GEMM):	1496.226 GFlop/s
+n=12000 threads=32 run=2
+ test(12000):	2.326565 secs
+ perf(GEMM):	1485.452 GFlop/s
+n=12000 threads=32 run=3
+ test(12000):	2.338310 secs
+ perf(GEMM):	1477.990 GFlop/s
+n=12000 threads=64 run=1
+ test(12000):	1.238365 secs
+ perf(GEMM):	2790.776 GFlop/s
+n=12000 threads=64 run=2
+ test(12000):	1.182775 secs
+ perf(GEMM):	2921.942 GFlop/s
+n=12000 threads=64 run=3
+ test(12000):	1.194102 secs
+ perf(GEMM):	2894.226 GFlop/s
+n=12000 threads=128 run=1
+ test(12000):	1.069981 secs
+ perf(GEMM):	3229.963 GFlop/s
+n=12000 threads=128 run=2
+ test(12000):	0.666007 secs
+ perf(GEMM):	5189.137 GFlop/s
+n=12000 threads=128 run=3
+ test(12000):	0.670756 secs
+ perf(GEMM):	5152.398 GFlop/s
