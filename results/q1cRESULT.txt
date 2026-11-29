@@ -1,0 +1,333 @@
+b-cn1701.hpc2n.umu.se
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           52 bits physical, 57 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  256
+On-line CPU(s) list:                     0-255
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD EPYC 9754 128-Core Processor
+CPU family:                              25
+Model:                                   160
+Thread(s) per core:                      1
+Core(s) per socket:                      128
+Socket(s):                               2
+Stepping:                                2
+Frequency boost:                         enabled
+CPU max MHz:                             3101,7190
+CPU min MHz:                             1500,0000
+BogoMIPS:                                4493.70
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 invpcid_single hw_pstate ssbd mba ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local avx512_bf16 clzero irperf xsaveerptr rdpru wbnoinvd amd_ppin cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif v_spec_ctrl avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid overflow_recov succor smca fsrm flush_l1d ibpb_exit_to_user
+Virtualization:                          AMD-V
+L1d cache:                               8 MiB (256 instances)
+L1i cache:                               8 MiB (256 instances)
+L2 cache:                                256 MiB (256 instances)
+L3 cache:                                512 MiB (32 instances)
+NUMA node(s):                            2
+NUMA node0 CPU(s):                       0-127
+NUMA node1 CPU(s):                       128-255
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Mitigation; safe RET
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl and seccomp
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; STIBP disabled; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Mitigation; Clear CPU buffers
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
+mode=sqrt base=1200 n=1200 threads=1 run=1
+ test(1200):	0.076364 secs
+ perf(GEMM):	45.257 GFlop/s
+mode=sqrt base=1200 n=1200 threads=1 run=2
+ test(1200):	0.074900 secs
+ perf(GEMM):	46.141 GFlop/s
+mode=sqrt base=1200 n=1200 threads=1 run=3
+ test(1200):	0.075397 secs
+ perf(GEMM):	45.837 GFlop/s
+mode=sqrt base=1200 n=1697 threads=2 run=1
+ test(1697):	0.110231 secs
+ perf(GEMM):	88.669 GFlop/s
+mode=sqrt base=1200 n=1697 threads=2 run=2
+ test(1697):	0.110694 secs
+ perf(GEMM):	88.298 GFlop/s
+mode=sqrt base=1200 n=1697 threads=2 run=3
+ test(1697):	0.113988 secs
+ perf(GEMM):	85.747 GFlop/s
+mode=sqrt base=1200 n=2400 threads=4 run=1
+ test(2400):	0.154083 secs
+ perf(GEMM):	179.435 GFlop/s
+mode=sqrt base=1200 n=2400 threads=4 run=2
+ test(2400):	0.153733 secs
+ perf(GEMM):	179.844 GFlop/s
+mode=sqrt base=1200 n=2400 threads=4 run=3
+ test(2400):	0.153740 secs
+ perf(GEMM):	179.837 GFlop/s
+mode=sqrt base=1200 n=3394 threads=8 run=1
+ test(3394):	0.214852 secs
+ perf(GEMM):	363.937 GFlop/s
+mode=sqrt base=1200 n=3394 threads=8 run=2
+ test(3394):	0.214963 secs
+ perf(GEMM):	363.748 GFlop/s
+mode=sqrt base=1200 n=3394 threads=8 run=3
+ test(3394):	0.214093 secs
+ perf(GEMM):	365.227 GFlop/s
+mode=sqrt base=1200 n=4800 threads=16 run=1
+ test(4800):	0.303073 secs
+ perf(GEMM):	729.805 GFlop/s
+mode=sqrt base=1200 n=4800 threads=16 run=2
+ test(4800):	0.300275 secs
+ perf(GEMM):	736.605 GFlop/s
+mode=sqrt base=1200 n=4800 threads=16 run=3
+ test(4800):	0.301844 secs
+ perf(GEMM):	732.775 GFlop/s
+mode=sqrt base=1200 n=6788 threads=32 run=1
+ test(6788):	0.434122 secs
+ perf(GEMM):	1440.934 GFlop/s
+mode=sqrt base=1200 n=6788 threads=32 run=2
+ test(6788):	0.435884 secs
+ perf(GEMM):	1435.109 GFlop/s
+mode=sqrt base=1200 n=6788 threads=32 run=3
+ test(6788):	0.426584 secs
+ perf(GEMM):	1466.396 GFlop/s
+mode=sqrt base=1200 n=9600 threads=64 run=1
+ test(9600):	0.632869 secs
+ perf(GEMM):	2795.954 GFlop/s
+mode=sqrt base=1200 n=9600 threads=64 run=2
+ test(9600):	0.617737 secs
+ perf(GEMM):	2864.442 GFlop/s
+mode=sqrt base=1200 n=9600 threads=64 run=3
+ test(9600):	0.643680 secs
+ perf(GEMM):	2748.992 GFlop/s
+mode=sqrt base=1200 n=13576 threads=128 run=1
+ test(13576):	1.111791 secs
+ perf(GEMM):	4501.137 GFlop/s
+mode=sqrt base=1200 n=13576 threads=128 run=2
+ test(13576):	1.063315 secs
+ perf(GEMM):	4706.342 GFlop/s
+mode=sqrt base=1200 n=13576 threads=128 run=3
+ test(13576):	0.948110 secs
+ perf(GEMM):	5278.210 GFlop/s
+mode=sqrt base=2500 n=2500 threads=1 run=1
+ test(2500):	0.654130 secs
+ perf(GEMM):	47.773 GFlop/s
+mode=sqrt base=2500 n=2500 threads=1 run=2
+ test(2500):	0.659094 secs
+ perf(GEMM):	47.414 GFlop/s
+mode=sqrt base=2500 n=2500 threads=1 run=3
+ test(2500):	0.653720 secs
+ perf(GEMM):	47.803 GFlop/s
+mode=sqrt base=2500 n=3536 threads=2 run=1
+ test(3536):	0.937575 secs
+ perf(GEMM):	94.311 GFlop/s
+mode=sqrt base=2500 n=3536 threads=2 run=2
+ test(3536):	0.939786 secs
+ perf(GEMM):	94.089 GFlop/s
+mode=sqrt base=2500 n=3536 threads=2 run=3
+ test(3536):	0.937211 secs
+ perf(GEMM):	94.347 GFlop/s
+mode=sqrt base=2500 n=5000 threads=4 run=1
+ test(5000):	1.349228 secs
+ perf(GEMM):	185.291 GFlop/s
+mode=sqrt base=2500 n=5000 threads=4 run=2
+ test(5000):	1.349735 secs
+ perf(GEMM):	185.222 GFlop/s
+mode=sqrt base=2500 n=5000 threads=4 run=3
+ test(5000):	1.436831 secs
+ perf(GEMM):	173.994 GFlop/s
+mode=sqrt base=2500 n=7071 threads=8 run=1
+ test(7071):	1.883763 secs
+ perf(GEMM):	375.358 GFlop/s
+mode=sqrt base=2500 n=7071 threads=8 run=2
+ test(7071):	1.973874 secs
+ perf(GEMM):	358.223 GFlop/s
+mode=sqrt base=2500 n=7071 threads=8 run=3
+ test(7071):	1.911311 secs
+ perf(GEMM):	369.948 GFlop/s
+mode=sqrt base=2500 n=10000 threads=16 run=1
+ test(10000):	2.681704 secs
+ perf(GEMM):	745.795 GFlop/s
+mode=sqrt base=2500 n=10000 threads=16 run=2
+ test(10000):	2.682182 secs
+ perf(GEMM):	745.662 GFlop/s
+mode=sqrt base=2500 n=10000 threads=16 run=3
+ test(10000):	2.689643 secs
+ perf(GEMM):	743.593 GFlop/s
+mode=sqrt base=2500 n=14142 threads=32 run=1
+ test(14142):	3.753575 secs
+ perf(GEMM):	1507.015 GFlop/s
+mode=sqrt base=2500 n=14142 threads=32 run=2
+ test(14142):	3.770269 secs
+ perf(GEMM):	1500.341 GFlop/s
+mode=sqrt base=2500 n=14142 threads=32 run=3
+ test(14142):	3.774001 secs
+ perf(GEMM):	1498.858 GFlop/s
+mode=sqrt base=2500 n=20000 threads=64 run=1
+ test(20000):	5.506281 secs
+ perf(GEMM):	2905.772 GFlop/s
+mode=sqrt base=2500 n=20000 threads=64 run=2
+ test(20000):	5.490246 secs
+ perf(GEMM):	2914.259 GFlop/s
+mode=sqrt base=2500 n=20000 threads=64 run=3
+ test(20000):	5.491695 secs
+ perf(GEMM):	2913.490 GFlop/s
+mode=sqrt base=2500 n=28284 threads=128 run=1
+ test(28284):	9.058342 secs
+ perf(GEMM):	4995.785 GFlop/s
+mode=sqrt base=2500 n=28284 threads=128 run=2
+ test(28284):	9.030632 secs
+ perf(GEMM):	5011.114 GFlop/s
+mode=sqrt base=2500 n=28284 threads=128 run=3
+ test(28284):	8.202299 secs
+ perf(GEMM):	5517.176 GFlop/s
+mode=cbrt base=1200 n=1200 threads=1 run=1
+ test(1200):	0.075984 secs
+ perf(GEMM):	45.483 GFlop/s
+mode=cbrt base=1200 n=1200 threads=1 run=2
+ test(1200):	0.074732 secs
+ perf(GEMM):	46.245 GFlop/s
+mode=cbrt base=1200 n=1200 threads=1 run=3
+ test(1200):	0.075209 secs
+ perf(GEMM):	45.952 GFlop/s
+mode=cbrt base=1200 n=1512 threads=2 run=1
+ test(1512):	0.078919 secs
+ perf(GEMM):	87.600 GFlop/s
+mode=cbrt base=1200 n=1512 threads=2 run=2
+ test(1512):	0.078562 secs
+ perf(GEMM):	87.998 GFlop/s
+mode=cbrt base=1200 n=1512 threads=2 run=3
+ test(1512):	0.079788 secs
+ perf(GEMM):	86.646 GFlop/s
+mode=cbrt base=1200 n=1905 threads=4 run=1
+ test(1905):	0.080890 secs
+ perf(GEMM):	170.930 GFlop/s
+mode=cbrt base=1200 n=1905 threads=4 run=2
+ test(1905):	0.078881 secs
+ perf(GEMM):	175.285 GFlop/s
+mode=cbrt base=1200 n=1905 threads=4 run=3
+ test(1905):	0.078705 secs
+ perf(GEMM):	175.675 GFlop/s
+mode=cbrt base=1200 n=2400 threads=8 run=1
+ test(2400):	0.079430 secs
+ perf(GEMM):	348.080 GFlop/s
+mode=cbrt base=1200 n=2400 threads=8 run=2
+ test(2400):	0.082387 secs
+ perf(GEMM):	335.587 GFlop/s
+mode=cbrt base=1200 n=2400 threads=8 run=3
+ test(2400):	0.078356 secs
+ perf(GEMM):	352.849 GFlop/s
+mode=cbrt base=1200 n=3024 threads=16 run=1
+ test(3024):	0.079899 secs
+ perf(GEMM):	692.202 GFlop/s
+mode=cbrt base=1200 n=3024 threads=16 run=2
+ test(3024):	0.079816 secs
+ perf(GEMM):	692.927 GFlop/s
+mode=cbrt base=1200 n=3024 threads=16 run=3
+ test(3024):	0.079829 secs
+ perf(GEMM):	692.810 GFlop/s
+mode=cbrt base=1200 n=3810 threads=32 run=1
+ test(3810):	0.084359 secs
+ perf(GEMM):	1311.206 GFlop/s
+mode=cbrt base=1200 n=3810 threads=32 run=2
+ test(3810):	0.081308 secs
+ perf(GEMM):	1360.416 GFlop/s
+mode=cbrt base=1200 n=3810 threads=32 run=3
+ test(3810):	0.082856 secs
+ perf(GEMM):	1335.000 GFlop/s
+mode=cbrt base=1200 n=4800 threads=64 run=1
+ test(4800):	0.088065 secs
+ perf(GEMM):	2511.606 GFlop/s
+mode=cbrt base=1200 n=4800 threads=64 run=2
+ test(4800):	0.086438 secs
+ perf(GEMM):	2558.861 GFlop/s
+mode=cbrt base=1200 n=4800 threads=64 run=3
+ test(4800):	0.085980 secs
+ perf(GEMM):	2572.520 GFlop/s
+mode=cbrt base=1200 n=6048 threads=128 run=1
+ test(6048):	0.114968 secs
+ perf(GEMM):	3848.465 GFlop/s
+mode=cbrt base=1200 n=6048 threads=128 run=2
+ test(6048):	0.125550 secs
+ perf(GEMM):	3524.102 GFlop/s
+mode=cbrt base=1200 n=6048 threads=128 run=3
+ test(6048):	0.167819 secs
+ perf(GEMM):	2636.484 GFlop/s
+mode=cbrt base=2500 n=2500 threads=1 run=1
+ test(2500):	0.655430 secs
+ perf(GEMM):	47.679 GFlop/s
+mode=cbrt base=2500 n=2500 threads=1 run=2
+ test(2500):	0.653659 secs
+ perf(GEMM):	47.808 GFlop/s
+mode=cbrt base=2500 n=2500 threads=1 run=3
+ test(2500):	0.658729 secs
+ perf(GEMM):	47.440 GFlop/s
+mode=cbrt base=2500 n=3150 threads=2 run=1
+ test(3150):	0.670605 secs
+ perf(GEMM):	93.217 GFlop/s
+mode=cbrt base=2500 n=3150 threads=2 run=2
+ test(3150):	0.668394 secs
+ perf(GEMM):	93.525 GFlop/s
+mode=cbrt base=2500 n=3150 threads=2 run=3
+ test(3150):	0.669883 secs
+ perf(GEMM):	93.317 GFlop/s
+mode=cbrt base=2500 n=3969 threads=4 run=1
+ test(3969):	0.678242 secs
+ perf(GEMM):	184.369 GFlop/s
+mode=cbrt base=2500 n=3969 threads=4 run=2
+ test(3969):	0.672121 secs
+ perf(GEMM):	186.048 GFlop/s
+mode=cbrt base=2500 n=3969 threads=4 run=3
+ test(3969):	0.671990 secs
+ perf(GEMM):	186.085 GFlop/s
+mode=cbrt base=2500 n=5000 threads=8 run=1
+ test(5000):	0.670102 secs
+ perf(GEMM):	373.077 GFlop/s
+mode=cbrt base=2500 n=5000 threads=8 run=2
+ test(5000):	0.669977 secs
+ perf(GEMM):	373.147 GFlop/s
+mode=cbrt base=2500 n=5000 threads=8 run=3
+ test(5000):	0.669952 secs
+ perf(GEMM):	373.161 GFlop/s
+mode=cbrt base=2500 n=6300 threads=16 run=1
+ test(6300):	0.672468 secs
+ perf(GEMM):	743.670 GFlop/s
+mode=cbrt base=2500 n=6300 threads=16 run=2
+ test(6300):	0.673233 secs
+ perf(GEMM):	742.825 GFlop/s
+mode=cbrt base=2500 n=6300 threads=16 run=3
+ test(6300):	0.672607 secs
+ perf(GEMM):	743.516 GFlop/s
+mode=cbrt base=2500 n=7937 threads=32 run=1
+ test(7937):	0.681058 secs
+ perf(GEMM):	1468.301 GFlop/s
+mode=cbrt base=2500 n=7937 threads=32 run=2
+ test(7937):	0.702931 secs
+ perf(GEMM):	1422.611 GFlop/s
+mode=cbrt base=2500 n=7937 threads=32 run=3
+ test(7937):	0.692546 secs
+ perf(GEMM):	1443.944 GFlop/s
+mode=cbrt base=2500 n=10000 threads=64 run=1
+ test(10000):	0.750682 secs
+ perf(GEMM):	2664.244 GFlop/s
+mode=cbrt base=2500 n=10000 threads=64 run=2
+ test(10000):	0.692099 secs
+ perf(GEMM):	2889.761 GFlop/s
+mode=cbrt base=2500 n=10000 threads=64 run=3
+ test(10000):	0.704686 secs
+ perf(GEMM):	2838.142 GFlop/s
+mode=cbrt base=2500 n=12599 threads=128 run=1
+ test(12599):	1.256905 secs
+ perf(GEMM):	3182.260 GFlop/s
+mode=cbrt base=2500 n=12599 threads=128 run=2
+ test(12599):	1.012466 secs
+ perf(GEMM):	3950.553 GFlop/s
+mode=cbrt base=2500 n=12599 threads=128 run=3
+ test(12599):	0.986777 secs
+ perf(GEMM):	4053.396 GFlop/s
