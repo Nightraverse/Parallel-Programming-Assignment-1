@@ -1,5 +1,5 @@
+// CHANGES FROM THE ORIGINAL gemm.c FILE COMMENTED OUT
 #define _XOPEN_SOURCE 700
-
 // gcc gemm.c -Wall -o test.x -O2 -L/opt/local/lib -lopenblas
 // gcc gemm.c -Wall -o test.x -O2 -L/Users/pauldj/works/libs/OpenBLAS-develop/ -lopenblas
 // icc gemm.c -Wall -o test.x -mkl
@@ -22,7 +22,7 @@ int dgemm_(char *, char *, int *, int *, int *, double *,
    } while(0) */
 
 
-// HELPER FUNCTION: returns wall-clock time in seconds
+// HELPER FUNCTiON: returns wall-clock time in seconds
    static double wall_time(void){
       struct timespec ts;
       clock_gettime(CLOCK_MONOTONIC, &ts);
@@ -70,6 +70,7 @@ int main( int argc, char *argv[]){
    // no longer needed, old time handling
    // get_ticks(ticksAFT);
    
+   // calculate total elapsed time
    elapsed = t_end - t_start; 
    
    // no longer needed, old time handling
@@ -78,8 +79,7 @@ int main( int argc, char *argv[]){
    /*
    printf(" test(%d):\t%.3g secs\n", m, ((double) ticks)/freq );
    printf("\n perf(GEMM):\t%.3g ops/sec\n", ops/(ticks/freq) );
-   printf("  eff(GEMM):\t%.3g\n", (ops/(ticks/freq))/(freq*ops_per_cycle) );
-   */
+   printf("  eff(GEMM):\t%.3g\n", (ops/(ticks/freq))/(freq*ops_per_cycle) );*/
 
    printf(" test(%d):\t%.6f secs\n", m, elapsed );
    printf(" perf(GEMM):\t%.3f GFlop/s\n", ops/elapsed/1e9 );

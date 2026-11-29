@@ -1,0 +1,117 @@
+b-cn1702.hpc2n.umu.se
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           52 bits physical, 57 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  256
+On-line CPU(s) list:                     0-255
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD EPYC 9754 128-Core Processor
+CPU family:                              25
+Model:                                   160
+Thread(s) per core:                      1
+Core(s) per socket:                      128
+Socket(s):                               2
+Stepping:                                2
+Frequency boost:                         enabled
+CPU max MHz:                             3101,7190
+CPU min MHz:                             1500,0000
+BogoMIPS:                                4493.15
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 invpcid_single hw_pstate ssbd mba ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local avx512_bf16 clzero irperf xsaveerptr rdpru wbnoinvd amd_ppin cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif v_spec_ctrl avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid overflow_recov succor smca fsrm flush_l1d ibpb_exit_to_user
+Virtualization:                          AMD-V
+L1d cache:                               8 MiB (256 instances)
+L1i cache:                               8 MiB (256 instances)
+L2 cache:                                256 MiB (256 instances)
+L3 cache:                                512 MiB (32 instances)
+NUMA node(s):                            2
+NUMA node0 CPU(s):                       0-127
+NUMA node1 CPU(s):                       128-255
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Mitigation; safe RET
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl and seccomp
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; STIBP disabled; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Mitigation; Clear CPU buffers
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
+n=1200 threads=1 run=1
+ test(1200):	0.075529 secs
+ perf(GEMM):	45.757 GFlop/s
+n=1200 threads=1 run=2
+ test(1200):	0.075914 secs
+ perf(GEMM):	45.525 GFlop/s
+n=1200 threads=1 run=3
+ test(1200):	0.075345 secs
+ perf(GEMM):	45.869 GFlop/s
+n=1200 threads=2 run=1
+ test(1200):	0.038297 secs
+ perf(GEMM):	90.241 GFlop/s
+n=1200 threads=2 run=2
+ test(1200):	0.038364 secs
+ perf(GEMM):	90.085 GFlop/s
+n=1200 threads=2 run=3
+ test(1200):	0.038542 secs
+ perf(GEMM):	89.667 GFlop/s
+n=1200 threads=4 run=1
+ test(1200):	0.020225 secs
+ perf(GEMM):	170.875 GFlop/s
+n=1200 threads=4 run=2
+ test(1200):	0.020239 secs
+ perf(GEMM):	170.756 GFlop/s
+n=1200 threads=4 run=3
+ test(1200):	0.021910 secs
+ perf(GEMM):	157.738 GFlop/s
+n=1200 threads=8 run=1
+ test(1200):	0.012938 secs
+ perf(GEMM):	267.118 GFlop/s
+n=1200 threads=8 run=2
+ test(1200):	0.011654 secs
+ perf(GEMM):	296.542 GFlop/s
+n=1200 threads=8 run=3
+ test(1200):	0.010812 secs
+ perf(GEMM):	319.654 GFlop/s
+n=12000 threads=1 run=1
+ test(12000):	73.073351 secs
+ perf(GEMM):	47.295 GFlop/s
+n=12000 threads=1 run=2
+ test(12000):	72.786186 secs
+ perf(GEMM):	47.482 GFlop/s
+n=12000 threads=1 run=3
+ test(12000):	72.835168 secs
+ perf(GEMM):	47.450 GFlop/s
+n=12000 threads=2 run=1
+ test(12000):	38.838271 secs
+ perf(GEMM):	88.984 GFlop/s
+n=12000 threads=2 run=2
+ test(12000):	38.724961 secs
+ perf(GEMM):	89.245 GFlop/s
+n=12000 threads=2 run=3
+ test(12000):	39.046424 secs
+ perf(GEMM):	88.510 GFlop/s
+n=12000 threads=4 run=1
+ test(12000):	19.267957 secs
+ perf(GEMM):	179.365 GFlop/s
+n=12000 threads=4 run=2
+ test(12000):	19.205021 secs
+ perf(GEMM):	179.953 GFlop/s
+n=12000 threads=4 run=3
+ test(12000):	19.182882 secs
+ perf(GEMM):	180.161 GFlop/s
+n=12000 threads=8 run=1
+ test(12000):	9.577493 secs
+ perf(GEMM):	360.846 GFlop/s
+n=12000 threads=8 run=2
+ test(12000):	9.474561 secs
+ perf(GEMM):	364.766 GFlop/s
+n=12000 threads=8 run=3
+ test(12000):	9.480247 secs
+ perf(GEMM):	364.547 GFlop/s

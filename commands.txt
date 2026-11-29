@@ -1,0 +1,24 @@
+SSH to kebnekaise:
+-ssh taha0054@kebnekaise.hpc2n.umu.se
+-[Password]
+
+
+Cloning Git:
+-git clone https://github.com/Nightraverse/Parallel-Programming-Assignment-1.git
+-ls
+-cd *
+
+
+Using scripts to run gemm.c
+-nano file.sh           (Creates/edits a specified file. 
+                        Save with ctrl + o, then enter, 
+                        and exit back to main terminal with ctrl + z)
+
+-sbatch file.sh         (Submits file to the queue, prints "Submitted 
+                        batch job <number>", this number is the job ID)
+
+-squeue -u taha0054     (Shows whether the job is waiting or running. 
+                        Empty table means job has finished)
+
+cat job.<number>.out    Prints the result of the job. Needs job ID from
+                        earlier. Use ls to find it again
