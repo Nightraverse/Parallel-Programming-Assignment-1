@@ -1,3 +1,1 @@
-These scripts weren't run from here, I wrote them in this folder and then
-copied and pasted them directly into the terminal after using nano 
-[script name] (which is also why one of them has a different name)
+These scripts weren't run from here, I wrote them in this folder and then copied and pasted them directly into the terminal after using nano [script name] (which is also why one of them has a different name)
