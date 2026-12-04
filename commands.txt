@@ -1,14 +1,3 @@
-SSH to kebnekaise:
--ssh taha0054@kebnekaise.hpc2n.umu.se
--[Password]
-
-
-Cloning Git:
--git clone https://github.com/Nightraverse/Parallel-Programming-Assignment-1.git
--ls
--cd *
-
-
 Using scripts to run gemm.c
 -nano file.sh           (Creates/edits a specified file. 
                         Save with ctrl + o, then enter, 
