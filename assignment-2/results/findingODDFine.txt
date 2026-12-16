@@ -1,41 +1,245 @@
-n=10
-group 0 has 4 members
-group 1 has 4 members
-group 2 has 2 members
-n=20
-group 0 has 8 members
-group 1 has 9 members
-group 2 has 3 members
-n=30
-group 0 has 10 members
-group 1 has 14 members
-group 2 has 6 members
-n=40
-group 0 has 12 members
-group 1 has 19 members
-group 2 has 9 members
-n=50
-group 0 has 15 members
-group 1 has 24 members
-group 2 has 11 members
-n=60
-group 0 has 17 members
-group 1 has 29 members
-group 2 has 14 members
-n=70
-group 0 has 19 members
-group 1 has 34 members
-group 2 has 17 members
-n=80
-group 0 has 22 members
-group 1 has 39 members
-group 2 has 19 members
 n=90
 group 0 has 24 members
 group 1 has 44 members
 group 2 has 22 members
+n=91
+group 0 has 24 members
+group 1 has 44 members
+group 2 has 23 members
+n=92
+group 0 has 24 members
+group 1 has 45 members
+group 2 has 23 members
+n=93
+group 0 has 24 members
+group 1 has 45 members
+group 2 has 24 members
+n=94
+group 0 has 24 members
+group 1 has 46 members
+group 2 has 24 members
+n=95
+group 0 has 24 members
+group 1 has 46 members
+group 2 has 25 members
+n=96
+group 0 has 24 members
+group 1 has 47 members
+group 2 has 25 members
+n=97
+group 0 has 25 members
+group 1 has 47 members
+group 2 has 25 members
+n=98
+group 0 has 25 members
+group 1 has 48 members
+group 2 has 25 members
+n=99
+group 0 has 25 members
+group 1 has 48 members
+group 2 has 26 members
 n=100
 group 0 has 25 members
 group 1 has 49 members
 group 2 has 26 members
+n=101
+group 0 has 26 members
+group 1 has 49 members
+group 2 has 26 members
+n=102
+group 0 has 26 members
+group 1 has 50 members
+group 2 has 26 members
+n=103
+group 0 has 27 members
+group 1 has 50 members
+group 2 has 26 members
+n=104
+group 0 has 27 members
+group 1 has 51 members
+group 2 has 26 members
+n=105
+group 0 has 27 members
+group 1 has 51 members
+group 2 has 27 members
+n=106
+group 0 has 27 members
+group 1 has 52 members
+group 2 has 27 members
+n=107
+group 0 has 28 members
+group 1 has 52 members
+group 2 has 27 members
+n=108
+group 0 has 28 members
+group 1 has 53 members
+group 2 has 27 members
+n=109
+group 0 has 29 members
+group 1 has 53 members
+group 2 has 27 members
+n=110
+group 0 has 29 members
+group 1 has 54 members
+group 2 has 27 members
+n=111
+group 0 has 29 members
+group 1 has 54 members
+group 2 has 28 members
+n=112
+group 0 has 29 members
+group 1 has 55 members
+group 2 has 28 members
+n=113
+group 0 has 30 members
+group 1 has 55 members
+group 2 has 28 members
+n=114
+group 0 has 30 members
+group 1 has 56 members
+group 2 has 28 members
+n=115
+group 0 has 30 members
+group 1 has 56 members
+group 2 has 29 members
+n=116
+group 0 has 30 members
+group 1 has 57 members
+group 2 has 29 members
+n=117
+group 0 has 30 members
+group 1 has 57 members
+group 2 has 30 members
+n=118
+group 0 has 30 members
+group 1 has 58 members
+group 2 has 30 members
+n=119
+group 0 has 30 members
+group 1 has 58 members
+group 2 has 31 members
+n=120
+group 0 has 30 members
+group 1 has 59 members
+group 2 has 31 members
+n=121
+group 0 has 30 members
+group 1 has 59 members
+group 2 has 32 members
+n=122
+group 0 has 30 members
+group 1 has 60 members
+group 2 has 32 members
+n=123
+group 0 has 30 members
+group 1 has 60 members
+group 2 has 33 members
+n=124
+group 0 has 30 members
+group 1 has 61 members
+group 2 has 33 members
+n=125
+group 0 has 30 members
+group 1 has 61 members
+group 2 has 34 members
+n=126
+group 0 has 30 members
+group 1 has 62 members
+group 2 has 34 members
+n=127
+group 0 has 31 members
+group 1 has 62 members
+group 2 has 34 members
+n=128
+group 0 has 31 members
+group 1 has 63 members
+group 2 has 34 members
+n=129
+group 0 has 31 members
+group 1 has 63 members
+group 2 has 35 members
+n=130
+group 0 has 31 members
+group 1 has 64 members
+group 2 has 35 members
+n=131
+group 0 has 32 members
+group 1 has 64 members
+group 2 has 35 members
+n=132
+group 0 has 32 members
+group 1 has 65 members
+group 2 has 35 members
+n=133
+group 0 has 32 members
+group 1 has 65 members
+group 2 has 36 members
+n=134
+group 0 has 32 members
+group 1 has 66 members
+group 2 has 36 members
+n=135
+group 0 has 32 members
+group 1 has 66 members
+group 2 has 37 members
+n=136
+group 0 has 32 members
+group 1 has 67 members
+group 2 has 37 members
+n=137
+group 0 has 33 members
+group 1 has 67 members
+group 2 has 37 members
+n=138
+group 0 has 33 members
+group 1 has 68 members
+group 2 has 37 members
+n=139
+group 0 has 34 members
+group 1 has 68 members
+group 2 has 37 members
+n=140
+group 0 has 34 members
+group 1 has 69 members
+group 2 has 37 members
+n=141
+group 0 has 34 members
+group 1 has 69 members
+group 2 has 38 members
+n=142
+group 0 has 34 members
+group 1 has 70 members
+group 2 has 38 members
+n=143
+group 0 has 34 members
+group 1 has 70 members
+group 2 has 39 members
+n=144
+group 0 has 34 members
+group 1 has 71 members
+group 2 has 39 members
+n=145
+group 0 has 34 members
+group 1 has 71 members
+group 2 has 40 members
+n=146
+group 0 has 34 members
+group 1 has 72 members
+group 2 has 40 members
+n=147
+group 0 has 34 members
+group 1 has 72 members
+group 2 has 41 members
+n=148
+group 0 has 34 members
+group 1 has 73 members
+group 2 has 41 members
+n=149
+group 0 has 35 members
+group 1 has 73 members
+group 2 has 41 members
+n=150
+group 0 has 35 members
+group 1 has 74 members
+group 2 has 41 members
 

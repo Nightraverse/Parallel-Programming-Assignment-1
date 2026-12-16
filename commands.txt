@@ -22,3 +22,13 @@ Using scripts to run gemm.c
 
 cat job.<number>.out    Prints the result of the job. Needs job ID from
                         earlier. Use ls to find it again
+
+
+
+
+scp q2.c taha0054@kebnekaise.hpc2n.umu.se:~/
+Nightraverse747*
+ssh taha0054@kebnekaise.hpc2n.umu.se
+ml foss/2025b
+mpicc q2.c -o q2
+mpirun -np 20 ./q2
