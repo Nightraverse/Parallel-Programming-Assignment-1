@@ -1,0 +1,41 @@
+n=10
+group 0 has 4 members
+group 1 has 4 members
+group 2 has 2 members
+n=20
+group 0 has 8 members
+group 1 has 9 members
+group 2 has 3 members
+n=30
+group 0 has 10 members
+group 1 has 14 members
+group 2 has 6 members
+n=40
+group 0 has 12 members
+group 1 has 19 members
+group 2 has 9 members
+n=50
+group 0 has 15 members
+group 1 has 24 members
+group 2 has 11 members
+n=60
+group 0 has 17 members
+group 1 has 29 members
+group 2 has 14 members
+n=70
+group 0 has 19 members
+group 1 has 34 members
+group 2 has 17 members
+n=80
+group 0 has 22 members
+group 1 has 39 members
+group 2 has 19 members
+n=90
+group 0 has 24 members
+group 1 has 44 members
+group 2 has 22 members
+n=100
+group 0 has 25 members
+group 1 has 49 members
+group 2 has 26 members
+

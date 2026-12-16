@@ -1,0 +1,139 @@
+20 PROCESSORS:
+
+world rank 16, number 17, color 0, key 4 -> new rank 1 of 8
+world rank 17, number 18, color 1, key 3 -> new rank 1 of 9
+world rank 19, number 20, color 1, key 1 -> new rank 0 of 9
+group 1 has 9 members
+group 1: sum of 1s = 9
+world rank 15, number 16, color 1, key 5 -> new rank 2 of 9
+world rank 18, number 19, color 0, key 2 -> new rank 0 of 8
+group 0 has 8 members
+group 0: sum of 1s = 8
+world rank 14, number 15, color 2, key 6 -> new rank 0 of 3
+group 2 has 3 members
+group 2: sum of 1s = 3
+world rank 6, number 7, color 0, key 14 -> new rank 4 of 8
+world rank 7, number 8, color 1, key 13 -> new rank 6 of 9
+world rank 13, number 14, color 1, key 7 -> new rank 3 of 9
+world rank 10, number 11, color 0, key 10 -> new rank 3 of 8
+world rank 1, number 2, color 0, key 19 -> new rank 7 of 8
+world rank 5, number 6, color 1, key 15 -> new rank 7 of 9
+world rank 3, number 4, color 1, key 17 -> new rank 8 of 9
+world rank 8, number 9, color 2, key 12 -> new rank 1 of 3
+world rank 2, number 3, color 0, key 18 -> new rank 6 of 8
+world rank 9, number 10, color 1, key 11 -> new rank 5 of 9
+world rank 12, number 13, color 0, key 8 -> new rank 2 of 8
+world rank 0, number 1, color 2, key 20 -> new rank 2 of 3
+world rank 4, number 5, color 0, key 16 -> new rank 5 of 8
+world rank 11, number 12, color 1, key 9 -> new rank 4 of 9
+
+
+
+
+100 PROCESSORS:
+world rank 3, number 4, color 1, key 97 -> new rank 48 of 49
+world rank 0, number 1, color 2, key 100 -> new rank 25 of 26
+world rank 6, number 7, color 0, key 94 -> new rank 21 of 25
+world rank 4, number 5, color 0, key 96 -> new rank 22 of 25
+world rank 2, number 3, color 0, key 98 -> new rank 23 of 25
+world rank 8, number 9, color 2, key 92 -> new rank 24 of 26
+world rank 10, number 11, color 0, key 90 -> new rank 20 of 25
+world rank 14, number 15, color 2, key 86 -> new rank 23 of 26
+world rank 9, number 10, color 1, key 91 -> new rank 45 of 49
+world rank 1, number 2, color 0, key 99 -> new rank 24 of 25
+world rank 5, number 6, color 1, key 95 -> new rank 47 of 49
+world rank 12, number 13, color 0, key 88 -> new rank 19 of 25
+world rank 7, number 8, color 1, key 93 -> new rank 46 of 49
+world rank 11, number 12, color 1, key 89 -> new rank 44 of 49
+world rank 20, number 21, color 2, key 80 -> new rank 22 of 26
+world rank 18, number 19, color 0, key 82 -> new rank 17 of 25
+world rank 13, number 14, color 1, key 87 -> new rank 43 of 49
+world rank 16, number 17, color 0, key 84 -> new rank 18 of 25
+world rank 17, number 18, color 1, key 83 -> new rank 41 of 49
+world rank 15, number 16, color 1, key 85 -> new rank 42 of 49
+world rank 19, number 20, color 1, key 81 -> new rank 40 of 49
+world rank 83, number 84, color 1, key 17 -> new rank 8 of 49
+world rank 84, number 85, color 2, key 16 -> new rank 5 of 26
+world rank 96, number 97, color 0, key 4 -> new rank 0 of 25
+group 0 has 25 members
+world rank 91, number 92, color 1, key 9 -> new rank 4 of 49
+world rank 81, number 82, color 1, key 19 -> new rank 9 of 49
+world rank 98, number 99, color 2, key 2 -> new rank 0 of 26
+group 2 has 26 members
+world rank 88, number 89, color 0, key 12 -> new rank 1 of 25
+world rank 97, number 98, color 1, key 3 -> new rank 1 of 49
+world rank 87, number 88, color 1, key 13 -> new rank 6 of 49
+world rank 99, number 100, color 1, key 1 -> new rank 0 of 49
+group 1 has 49 members
+world rank 62, number 63, color 2, key 38 -> new rank 11 of 26
+world rank 85, number 86, color 1, key 15 -> new rank 7 of 49
+world rank 95, number 96, color 1, key 5 -> new rank 2 of 49
+world rank 90, number 91, color 2, key 10 -> new rank 3 of 26
+world rank 94, number 95, color 2, key 6 -> new rank 1 of 26
+world rank 89, number 90, color 1, key 11 -> new rank 5 of 49
+world rank 92, number 93, color 2, key 8 -> new rank 2 of 26
+world rank 86, number 87, color 2, key 14 -> new rank 4 of 26
+world rank 80, number 81, color 2, key 20 -> new rank 6 of 26
+world rank 93, number 94, color 1, key 7 -> new rank 3 of 49
+world rank 82, number 83, color 0, key 18 -> new rank 2 of 25
+world rank 67, number 68, color 1, key 33 -> new rank 16 of 49
+world rank 65, number 66, color 1, key 35 -> new rank 17 of 49
+world rank 68, number 69, color 2, key 32 -> new rank 9 of 26
+world rank 64, number 65, color 2, key 36 -> new rank 10 of 26
+world rank 63, number 64, color 1, key 37 -> new rank 18 of 49
+world rank 30, number 31, color 0, key 70 -> new rank 14 of 25
+world rank 61, number 62, color 1, key 39 -> new rank 19 of 49
+world rank 66, number 67, color 0, key 34 -> new rank 6 of 25
+world rank 34, number 35, color 2, key 66 -> new rank 18 of 26
+world rank 70, number 71, color 0, key 30 -> new rank 5 of 25
+world rank 26, number 27, color 2, key 74 -> new rank 20 of 26
+world rank 71, number 72, color 1, key 29 -> new rank 14 of 49
+world rank 74, number 75, color 2, key 26 -> new rank 8 of 26
+world rank 73, number 74, color 1, key 27 -> new rank 13 of 49
+world rank 32, number 33, color 2, key 68 -> new rank 19 of 26
+world rank 75, number 76, color 1, key 25 -> new rank 12 of 49
+world rank 69, number 70, color 1, key 31 -> new rank 15 of 49
+world rank 22, number 23, color 0, key 78 -> new rank 16 of 25
+world rank 72, number 73, color 0, key 28 -> new rank 4 of 25
+world rank 76, number 77, color 2, key 24 -> new rank 7 of 26
+world rank 33, number 34, color 1, key 67 -> new rank 33 of 49
+world rank 78, number 79, color 0, key 22 -> new rank 3 of 25
+world rank 79, number 80, color 1, key 21 -> new rank 10 of 49
+world rank 35, number 36, color 1, key 65 -> new rank 32 of 49
+world rank 77, number 78, color 1, key 23 -> new rank 11 of 49
+world rank 31, number 32, color 1, key 69 -> new rank 34 of 49
+world rank 36, number 37, color 0, key 64 -> new rank 13 of 25
+world rank 23, number 24, color 1, key 77 -> new rank 38 of 49
+world rank 29, number 30, color 1, key 71 -> new rank 35 of 49
+world rank 38, number 39, color 2, key 62 -> new rank 17 of 26
+world rank 24, number 25, color 2, key 76 -> new rank 21 of 26
+world rank 60, number 61, color 0, key 40 -> new rank 7 of 25
+world rank 42, number 43, color 0, key 58 -> new rank 11 of 25
+world rank 21, number 22, color 1, key 79 -> new rank 39 of 49
+world rank 58, number 59, color 0, key 42 -> new rank 8 of 25
+world rank 27, number 28, color 1, key 73 -> new rank 36 of 49
+world rank 25, number 26, color 1, key 75 -> new rank 37 of 49
+world rank 28, number 29, color 0, key 72 -> new rank 15 of 25
+world rank 59, number 60, color 1, key 41 -> new rank 20 of 49
+world rank 37, number 38, color 1, key 63 -> new rank 31 of 49
+world rank 44, number 45, color 2, key 56 -> new rank 16 of 26
+world rank 49, number 50, color 1, key 51 -> new rank 25 of 49
+world rank 57, number 58, color 1, key 43 -> new rank 21 of 49
+world rank 53, number 54, color 1, key 47 -> new rank 23 of 49
+world rank 56, number 57, color 2, key 44 -> new rank 12 of 26
+world rank 43, number 44, color 1, key 57 -> new rank 28 of 49
+world rank 40, number 41, color 0, key 60 -> new rank 12 of 25
+world rank 52, number 53, color 0, key 48 -> new rank 9 of 25
+world rank 51, number 52, color 1, key 49 -> new rank 24 of 49
+world rank 50, number 51, color 2, key 50 -> new rank 14 of 26
+world rank 55, number 56, color 1, key 45 -> new rank 22 of 49
+world rank 41, number 42, color 1, key 59 -> new rank 29 of 49
+world rank 39, number 40, color 1, key 61 -> new rank 30 of 49
+world rank 47, number 48, color 1, key 53 -> new rank 26 of 49
+world rank 54, number 55, color 2, key 46 -> new rank 13 of 26
+world rank 45, number 46, color 1, key 55 -> new rank 27 of 49
+world rank 46, number 47, color 0, key 54 -> new rank 10 of 25
+world rank 48, number 49, color 2, key 52 -> new rank 15 of 26
+group 2: sum of 1s = 26
+group 1: sum of 1s = 49
+group 0: sum of 1s = 25
