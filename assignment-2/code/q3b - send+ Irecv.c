@@ -40,10 +40,13 @@ my_Reduce_1(int *V, int n, int dest, MPI_Op op){
                 MPI_Send(V, n, MPI_INT, reciever, 0, MPI_COMM_WORLD);   // send data to reciever
             }
             
+            // THIS WAS CHANGED FROM Q3
             else if(me == reciever){                                    // if current process is the reciever
-                MPI_Recv(tmp, n, MPI_INT, sender, 0,                    // recieve data from sender
-                    MPI_COMM_WORLD, MPI_STATUS_IGNORE); 
-                combine(V, tmp, n, op);                                 // combine recieved data with current data
+                MPI_Request req;                                        // request handle for non blocking receive 
+                MPI_Irecv(tmp, n, MPI_INT, sender, 0,                   // change recv to Irecv, and MPI_STATUS_IGNORE to pointer to req 
+                    MPI_COMM_WORLD, &req); 
+                MPI_Wait(&req, MPI_STATUS_IGNORE);                      // wait for the non blocking receive to complete
+                combine(V, tmp, n, op);                                 // this part doesnt change, that works fine
             }
             
             next[newCount++] = reciever;                                // add reciever to next stage list
