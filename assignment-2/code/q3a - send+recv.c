@@ -1,7 +1,8 @@
-#define MSMPI_NO_SAL
+#define MSMPI_NO_SAL // I made this on windows, it is not needed on linux (and who actually uses mac?)
 #include <mpi.h>
 #include <stdio.h>
 #include <string.h>
+#include <stdlib.h>
 
 // MPI SEND AND MPI RECV VARIATION
 
@@ -17,7 +18,7 @@ static void combine(int *mine, const int *other, int n, MPI_Op op){
     }
 }
 
-my_Reduce_1(int *V, int n, int dest, MPI_Op op){ 
+void my_Reduce_1(int *V, int n, int dest, MPI_Op op){ 
     int me, nP;
     MPI_Comm_rank(MPI_COMM_WORLD, &me);
     MPI_Comm_size(MPI_COMM_WORLD, &nP);
@@ -26,11 +27,11 @@ my_Reduce_1(int *V, int n, int dest, MPI_Op op){
     int *next = (int *)malloc(nP* sizeof(int));                         // list for next stage
     int *tmp = (int *)malloc(n * sizeof(int));                          // buffer to recieve data from other processes
     int count = nP, i;                                                  // count of active processes, loop counter
-    for(i=0; i < nP; i++) active[i] = 1;                                // all processes are active at the start
+    for(i=0; i < nP; i++) active[i] = i;                                // all processes are active at the start
 
     while(count > 1){
         int newCount = 0;                                               // count of active processes for next stage
-        for(i=0; i + 1 < count; i++){                                   // loop through active processors in pairs
+        for(i=0; i + 1 < count; i+=2){                                   // loop through active processors in pairs
             int a = active[i];                                          // first process in 
             int b = active[i+1];                                        // second proces in pair
             int reciever = (b == dest) ? b : a;                         // compares to see which process will recieve data
