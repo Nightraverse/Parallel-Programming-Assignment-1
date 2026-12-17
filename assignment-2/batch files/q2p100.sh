@@ -1,4 +1,3 @@
-  GNU nano 7.2                                                            q2p100.sh                                                                     
 #!/bin/bash
 #SBATCH -A hpc2ncourses2026-020
 #SBATCH -n 100
