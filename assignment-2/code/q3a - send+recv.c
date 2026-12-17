@@ -85,12 +85,23 @@ void runTiming(int me, int nP){
         my_Reduce_1(B, m, dt, MPI_SUM);
 
         for(int r = 0; r < reps; r++){
-            MPI_Barrier(MPI_COMM_WORLD);                                         // timing the reduce
+            // time MPI_Reduce
+            MPI_Barrier(MPI_COMM_WORLD);
             double t0 = MPI_Wtime();
             MPI_Reduce(A, R, m, MPI_INT, MPI_SUM, dt, MPI_COMM_WORLD);
             local = MPI_Wtime() - t0;
             MPI_Reduce(&local, &worst, 1, MPI_DOUBLE, MPI_MAX, 0, MPI_COMM_WORLD);
+            tRef += worst;
+
+            // time my_Reduce
+            memcpy(B, A, m * sizeof(int));
+            MPI_Barrier(MPI_COMM_WORLD);
+            t0 = MPI_Wtime();
+            my_Reduce_1(B, m, dt, MPI_SUM);
+            local = MPI_Wtime() - t0;
+            MPI_Reduce(&local, &worst, 1, MPI_DOUBLE, MPI_MAX, 0, MPI_COMM_WORLD);
             tMine += worst;
+
         }
 
         if(me == 0) printf("%d  %e  %e\n", m, tRef / reps, tMine / reps);    // print average time for MPI_Reduce
@@ -144,7 +155,7 @@ int main(int argc, char *argv[]){
         printf("my_Reduce_1 passed all tests\n");
     }
 
-    run_timing(me, nP);
+    runTiming(me, nP);
 
     free(V); free(W); free(ref);
     MPI_Finalize();
