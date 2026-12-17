@@ -89,7 +89,7 @@ int main(int argc, char *argv[]){
             memcpy(W, V, n * sizeof(int));                              // copy V to W
 
             MPI_Reduce(W, ref, n, MPI_INT, ops[k], d, MPI_COMM_WORLD);  // reduce W into ref
-            my_Reduce_1(W, n, d, ops);                                  // homemade reduction, results land in W on rank d
+            my_Reduce_1(W, n, d, ops[k]);                               // homemade reduction, results land in W on rank d
         
             
             if(me == d && memcmp(W, ref, n * sizeof(int)) != 0){        // error handling

@@ -31,7 +31,7 @@ void my_Reduce_1(int *V, int n, int dest, MPI_Op op){
 
     while(count > 1){
         int newCount = 0;                                               // count of active processes for next stage
-        for(i=0; i + 1 < count; i++){                                   // loop through active processors in pairs
+        for(i=0; i + 1 < count; i+=2){                                   // loop through active processors in pairs
             int a = active[i];                                          // first process in 
             int b = active[i+1];                                        // second proces in pair
             int reciever = (b == dest) ? b : a;                         // compares to see which process will recieve data
@@ -41,7 +41,7 @@ void my_Reduce_1(int *V, int n, int dest, MPI_Op op){
                 MPI_Send(V, n, MPI_INT, reciever, 0, MPI_COMM_WORLD);   // send data to reciever
             }
             
-            // THIS WAS CHANGED FROM Q3
+            // THIS WAS CHANGED FROM Q3A
             else if(me == reciever){                                    // if current process is the reciever
                 MPI_Request req;                                        // request handle for non blocking receive 
                 MPI_Irecv(tmp, n, MPI_INT, sender, 0,                   // change recv to Irecv, and MPI_STATUS_IGNORE to pointer to req 
@@ -92,7 +92,7 @@ int main(int argc, char *argv[]){
             memcpy(W, V, n * sizeof(int));                              // copy V to W
 
             MPI_Reduce(W, ref, n, MPI_INT, ops[k], d, MPI_COMM_WORLD);  // reduce W into ref
-            my_Reduce_1(W, n, d, ops);                                  // homemade reduction, results land in W on rank d
+            my_Reduce_1(W, n, d, ops[k]);                                  // homemade reduction, results land in W on rank d
         
             
             if(me == d && memcmp(W, ref, n * sizeof(int)) != 0){        // error handling
