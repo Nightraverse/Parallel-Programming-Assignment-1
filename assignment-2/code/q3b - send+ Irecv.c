@@ -18,7 +18,7 @@ static void combine(int *mine, const int *other, int n, MPI_Op op){
     }
 }
 
-void my_Reduce_1(int *V, int n, int dest, MPI_Op op){ 
+void my_Reduce_2(int *V, int n, int dest, MPI_Op op){ 
     int me, nP;
     MPI_Comm_rank(MPI_COMM_WORLD, &me);
     MPI_Comm_size(MPI_COMM_WORLD, &nP);
@@ -92,18 +92,18 @@ int main(int argc, char *argv[]){
             memcpy(W, V, n * sizeof(int));                              // copy V to W
 
             MPI_Reduce(W, ref, n, MPI_INT, ops[k], d, MPI_COMM_WORLD);  // reduce W into ref
-            my_Reduce_1(W, n, d, ops[k]);                                  // homemade reduction, results land in W on rank d
+            my_Reduce_2(W, n, d, ops[k]);                                  // homemade reduction, results land in W on rank d
         
             
             if(me == d && memcmp(W, ref, n * sizeof(int)) != 0){        // error handling
-                printf("ERROR: my_Reduce_1 failed for op %d on rank %d\n", k, me);
+                printf("ERROR: my_Reduce_2 failed for op %d on rank %d\n", k, me);
                 ok = 0;
             }
         }
     }
 
     if(me == 0 && ok){
-        printf("my_Reduce_1 passed all tests\n");
+        printf("my_Reduce_2 passed all tests\n");
     }
 
 
