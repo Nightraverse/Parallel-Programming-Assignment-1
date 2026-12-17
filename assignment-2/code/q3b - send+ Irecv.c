@@ -84,7 +84,7 @@ void runTiming(int me, int nP){
         // warmup
         MPI_Reduce(A, R, m, MPI_INT, MPI_SUM, dt, MPI_COMM_WORLD);
         memcpy(B, A, m * sizeof(int));
-        my_Reduce_1(B, m, dt, MPI_SUM);
+        my_Reduce_2(B, m, dt, MPI_SUM);
 
         for(int r = 0; r < reps; r++){
             // time MPI_Reduce
@@ -99,7 +99,7 @@ void runTiming(int me, int nP){
             memcpy(B, A, m * sizeof(int));
             MPI_Barrier(MPI_COMM_WORLD);
             t0 = MPI_Wtime();
-            my_Reduce_1(B, m, dt, MPI_SUM);
+            my_Reduce_2(B, m, dt, MPI_SUM);
             local = MPI_Wtime() - t0;
             MPI_Reduce(&local, &worst, 1, MPI_DOUBLE, MPI_MAX, 0, MPI_COMM_WORLD);
             tMine += worst;
