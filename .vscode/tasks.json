@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build MPI",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-I", "C:/Program Files (x86)/Microsoft SDKs/MPI/Include",
+                "${file}",
+                "C:/Program Files (x86)/Microsoft SDKs/MPI/Lib/x64/msmpi.lib",
+                "-o", "${fileDirname}/${fileBasenameNoExtension}.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$msCompile"]
+        }
+    ]
+}   
