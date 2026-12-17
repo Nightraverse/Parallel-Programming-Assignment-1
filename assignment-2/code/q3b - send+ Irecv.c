@@ -65,6 +65,55 @@ void my_Reduce_2(int *V, int n, int dest, MPI_Op op){
     free(active); free(next); free(tmp);
 }
 
+void runTiming(int me, int nP){
+    int maxN = 1000000;                                                     // maximum size of binary tree V
+    int sizes[4] = {1, 1000, 100000, 1000000};                              // array sizes being times
+    int reps = 5;                                                           // number of repetitions for each size
+    int dt = nP/2;                                                          // destination rank for timing
+    int *A = (int *)malloc(maxN * sizeof(int));                             // input data
+    int *B = (int *)malloc(maxN * sizeof(int));                             // copy being worked on
+    int *R = (int *)malloc(maxN * sizeof(int));                             // result buffer
+
+    for(int j = 0; j < maxN; j++) A[j] = me + j % 100;
+    if(me == 0) printf("n  MPI_Reduce  my_Reduce\n");                       // header, just tidies up output
+    
+    for(int s = 0; s < 4; s++){
+        int m = sizes[s];                                                   // current size being timed
+        double tRef = 0, tMine = 0, local, worst;                           // timers for MPI
+
+        // warmup
+        MPI_Reduce(A, R, m, MPI_INT, MPI_SUM, dt, MPI_COMM_WORLD);
+        memcpy(B, A, m * sizeof(int));
+        my_Reduce_1(B, m, dt, MPI_SUM);
+
+        for(int r = 0; r < reps; r++){
+            // time MPI_Reduce
+            MPI_Barrier(MPI_COMM_WORLD);
+            double t0 = MPI_Wtime();
+            MPI_Reduce(A, R, m, MPI_INT, MPI_SUM, dt, MPI_COMM_WORLD);
+            local = MPI_Wtime() - t0;
+            MPI_Reduce(&local, &worst, 1, MPI_DOUBLE, MPI_MAX, 0, MPI_COMM_WORLD);
+            tRef += worst;
+
+            // time my_Reduce
+            memcpy(B, A, m * sizeof(int));
+            MPI_Barrier(MPI_COMM_WORLD);
+            t0 = MPI_Wtime();
+            my_Reduce_1(B, m, dt, MPI_SUM);
+            local = MPI_Wtime() - t0;
+            MPI_Reduce(&local, &worst, 1, MPI_DOUBLE, MPI_MAX, 0, MPI_COMM_WORLD);
+            tMine += worst;
+
+        }
+
+        if(me == 0) printf("%d  %e  %e\n", m, tRef / reps, tMine / reps);    // print average time for MPI_Reduce
+    }
+    
+    free(A); free(B); free(R);
+}
+
+
+
 int main(int argc, char *argv[]){
     int me;      
     int n;                                                              // size of binary tree V
@@ -106,6 +155,7 @@ int main(int argc, char *argv[]){
         printf("my_Reduce_2 passed all tests\n");
     }
 
+    runTiming(me, nP);
 
     free(V); free(W); free(ref);
     MPI_Finalize();

@@ -111,9 +111,6 @@ void runTiming(int me, int nP){
 }
 
 
-
-
-
 int main(int argc, char *argv[]){
     int me;      
     int n;                                                              // size of binary tree V
